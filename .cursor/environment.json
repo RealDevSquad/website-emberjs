@@ -1,0 +1,11 @@
+{
+  "name": "website-emberjs",
+  "install": "export NVM_DIR=\"$HOME/.nvm\" && . \"$NVM_DIR/nvm.sh\" && nvm install && nvm alias default \"$(cat .nvmrc)\" && npm ci",
+  "terminals": [
+    {
+      "name": "ember serve",
+      "command": "export NVM_DIR=\"$HOME/.nvm\" && . \"$NVM_DIR/nvm.sh\" && nvm use && exec node_modules/.bin/ember serve --port 4200"
+    }
+  ],
+  "ports": [4200]
+}
